@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/OpenEPaperLink/py-oepl/compare/v1.0.2...v1.0.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* link the package to its repository in the OpenEPaperLink org ([67cce5f](https://github.com/OpenEPaperLink/py-oepl/commit/67cce5fff165423a329409c08ed99c3c224edd1f))
+
 ## [1.0.2](https://github.com/g4bri3lDev/py-oepl/compare/v1.0.1...v1.0.2) (2026-11-27)
 
 
