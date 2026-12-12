@@ -48,6 +48,12 @@ dev = [
     "prek>=0.3.4",
 ]
 
+[project.urls]
+Homepage = "https://openepaperlink.org"
+Repository = "https://github.com/OpenEPaperLink/py-oepl"
+Documentation = "https://github.com/OpenEPaperLink/py-oepl#readme"
+Issues = "https://github.com/OpenEPaperLink/py-oepl/issues"
+
 [project.scripts]
 oepl = "oepl.cli:main"
 
