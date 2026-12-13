@@ -89,6 +89,18 @@ def test_tag_capability_flags_match_firmware(tag_dict):
     assert TagCapability.WAKE_BUTTON not in flags
 
 
+@pytest.mark.parametrize(
+    ("raw", "reason"),
+    [(0x01, WakeupReason.BOOT), (0x06, WakeupReason.BUTTON3)],
+)
+def test_tag_wakeup_reasons_the_ap_passes_on_from_atc_tags(tag_dict, raw, reason):
+    """The AP passes on codes up to 0x06 from tags running ATC firmware."""
+    tag_dict["wakeupReason"] = raw
+    tag = Tag.from_dict(tag_dict)
+    assert tag.wakeup_reason is reason
+    assert not tag.wakeup_reason.name.startswith("UNKNOWN")
+
+
 def test_tag_capability_flags_ignores_unknown_bits(tag_dict):
     """Unknown high bits must not break flag construction."""
     tag_dict["capabilities"] = 0xF001

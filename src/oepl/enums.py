@@ -165,10 +165,13 @@ class WakeupReason(OEPLIntEnum):
     """Reason the tag woke up and checked in (from oepl-definitions.h)."""
 
     TIMED = 0x00
+    BOOT = 0x01
     GPIO = 0x02
     NFC = 0x03
     BUTTON1 = 0x04
     BUTTON2 = 0x05
+    BUTTON3 = 0x06
+    """Sent by the AP for tags running ATC firmware, which have up to three buttons."""
     RF = 0x0F
     FAILED_OTA = 0xE0
     FIRST_BOOT = 0xFC
