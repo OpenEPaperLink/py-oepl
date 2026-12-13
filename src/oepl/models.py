@@ -677,10 +677,11 @@ class TagType:
         source: ``TagCapability.WAKE_BUTTON`` is not populated by tag firmware.
 
         The **number** of buttons is not declared anywhere. Real hardware has
-        one or two (the 4.2" TG-GR42 has two, the M3 4.2" BWRY has one) and the
-        firmware defines wake reasons ``BUTTON1`` and ``BUTTON2``, but
-        ``options`` carries only a single ``"button"`` token. Callers that map
-        buttons to something user-visible should assume both may occur.
+        one or two (the 4.2" TG-GR42 has two, the M3 4.2" BWRY has one), tags
+        running ATC firmware up to three, and the AP defines wake reasons
+        ``BUTTON1`` to ``BUTTON3``, but ``options`` carries only a single
+        ``"button"`` token. Callers that map buttons to something user-visible
+        should assume any of them may occur.
         """
         return "button" in self.options
 
